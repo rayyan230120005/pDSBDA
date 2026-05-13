@@ -1,0 +1,5 @@
+Hello World
+Hello Hadoop
+Hadoop is a distributed framework
+MapReduce is a programming model
+Hello MapReduce
